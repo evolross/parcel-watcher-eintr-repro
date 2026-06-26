@@ -1,0 +1,17 @@
+{
+  "name": "parcel-watcher-eintr-repro",
+  "version": "1.0.0",
+  "description": "Minimal reproduction for @parcel/watcher EINTR bug in Docker",
+  "main": "reproduce.js",
+  "scripts": {
+    "start": "node reproduce.js",
+    "docker:build": "docker build -t parcel-watcher-eintr .",
+    "docker:run": "docker run --rm parcel-watcher-eintr",
+    "docker:build:amd64": "docker build --platform linux/amd64 -t parcel-watcher-eintr .",
+    "docker:run:amd64": "docker run --rm --platform linux/amd64 parcel-watcher-eintr"
+  },
+  "dependencies": {
+    "@parcel/watcher": "^2.5.6"
+  },
+  "license": "MIT"
+}
